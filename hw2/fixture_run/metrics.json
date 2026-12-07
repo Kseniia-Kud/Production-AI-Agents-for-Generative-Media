@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "run_id": "20261207T102451Z-ecd7",
+  "steps": 7,
+  "judge_calls": 2,
+  "attempts": {
+    "keyframe": 1,
+    "video": 0
+  },
+  "accept_rate": 0.5,
+  "rejected_share": 0.0,
+  "llm_tokens": 7180,
+  "latency_s": [
+    1.247
+  ],
+  "video_latency_s": [],
+  "cost_by_step": {
+    "keyframe": 0.000717025
+  },
+  "marginal_cost_usd": 0.000717025,
+  "possible_duplicates": 0,
+  "stop_reason": "video_denied",
+  "fixture_run": true,
+  "session_spend_usd": null
+}
